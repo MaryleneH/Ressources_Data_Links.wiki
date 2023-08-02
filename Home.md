@@ -1,0 +1,12 @@
+🥇  **Welcome to the Ressources_Data_Links wiki!**
+
+## K8s
+- [Why Should ML Engineers Learn Kubernetes?](https://hamel.dev/blog/posts/k8s/)
+- [Why data scientists shouldn’t need to know Kubernetes](https://huyenchip.com/2021/09/13/data-science-infrastructure.html)
+
+## Metaflow
+- [Better Airflow with Metaflow](https://outerbounds.com/blog/better-airflow-with-metaflow/)
+- [Whisper with Metaflow on Kubernetes](https://outerbounds.com/blog/whisper-kubernetes/)
+- [metaflow repo on Gtihub](https://github.com/Netflix/metaflow)
+
+
