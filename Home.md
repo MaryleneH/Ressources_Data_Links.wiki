@@ -11,6 +11,7 @@
 
 ## Outerbands
 - [MLOps for Foundation Models: Whisper and Metaflow](https://outerbounds.com/blog/mlops-whisper-and-metaflow/)
-- [A robust platform for every data science person and project](https://outerbounds.com/platform/)
+- [A robust platform for every data science person and project](https://outerbounds.com/platform
+- [Slack group](https://outerbounds-community.slack.com/join/shared_invite/zt-1vxrtt2jb-Aw2GhszLPQuBzfCLffDGMg#/shared-invite/email)
 
 
