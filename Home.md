@@ -9,4 +9,8 @@
 - [Whisper with Metaflow on Kubernetes](https://outerbounds.com/blog/whisper-kubernetes/)
 - [metaflow repo on Gtihub](https://github.com/Netflix/metaflow)
 
+## Outerbands
+- [MLOps for Foundation Models: Whisper and Metaflow](https://outerbounds.com/blog/mlops-whisper-and-metaflow/)
+- [A robust platform for every data science person and project](https://outerbounds.com/platform/)
+
 
